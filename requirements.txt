@@ -1,3 +1,4 @@
+streamlit
 pymupdf
 langchain-core
 langchain-text-splitters
